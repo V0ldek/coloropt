@@ -6,7 +6,7 @@ import numpy as np
 
 from scipy.optimize import minimize
 from colortools import *
-from colormath.color_objects import *
+from colormath2.color_objects import *
 
 
 @click.command()

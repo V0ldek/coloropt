@@ -1,6 +1,6 @@
-from colormath import color_diff
-from colormath.color_objects import sRGBColor, LabColor, HSVColor, CMYKColor, LCHabColor
-from colormath.color_conversions import convert_color
+from colormath2 import color_diff
+from colormath2.color_objects import sRGBColor, LabColor, HSVColor, CMYKColor, LCHabColor
+from colormath2.color_conversions import convert_color
 import numpy as np
 import itertools
 
